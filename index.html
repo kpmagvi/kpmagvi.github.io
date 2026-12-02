@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kpmagvi.github.io/">
 <meta property="og:image" content="https://kpmagvi.github.io/logo.png">
-<meta property="og:site_name" content="KPM PT Asia Global Venture International">
+<meta property="og:site_name" content="kpmagvi.github.io">
 <meta property="og:locale" content="id_ID">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://kpmagvi.github.io/">
@@ -415,7 +415,7 @@ footer .fl .share a.btn{display:inline-flex;padding:0 16px}
       <p data-c="address"></p>
     </div>
     <div class="fl"><h3>Menu</h3><a href="#cara">Cara Bergabung</a><a href="#keuntungan">Keuntungan</a><a href="#syariah">Prinsip Syariah</a><a href="#daftar">Daftar Mitra</a><a href="#video">Video</a><a href="#jadwal">Jadwal</a><a href="#faq">FAQ</a><a href="#sosmed">Media Sosial</a></div>
-    <div class="fl"><h3>Kontak</h3><a class="wa" id="fwa" href="#" target="_blank" rel="noopener"></a><a id="fem" href="#"></a><span id="soc"></span>
+    <div class="fl"><h3>Kontak</h3><a class="wa" id="fwa" href="#" target="_blank" rel="noopener"></a><a id="fem" href="#"></a><a href="https://kpmagvi.github.io/">🌐 https://kpmagvi.github.io/</a><span id="soc"></span>
       <div class="share"><a class="btn b-ghost" id="shwa" href="#" target="_blank" rel="noopener">Bagikan ke WhatsApp</a><button class="btn b-ghost" id="cp" type="button">Salin link</button></div></div>
   </div>
   <p class="disc-t" data-c="disclaimer"></p>
@@ -564,7 +564,7 @@ if (C.testimonials.length) { $("#testimoni").hidden = false; $("#testis").innerH
 const soc = Object.entries(C.social || {}).filter(([, u]) => /^https?:\/\//.test(u));
 $("#soc").innerHTML = soc.map(([k, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc({tiktok:"TikTok"}[k] || k[0].toUpperCase() + k.slice(1))}</a>`).join("");
 
-const pageUrl = location.protocol.startsWith("http") ? location.href.split("#")[0] : "";
+const pageUrl = "https://kpmagvi.github.io/";
 $("#shwa").href = "https://wa.me/?text=" + encodeURIComponent("Yuk join mitra bisnis bersama " + C.teamName + "! " + pageUrl);
 $("#cp").addEventListener("click", async () => { try { await navigator.clipboard.writeText(pageUrl || location.href); $("#cp").textContent = "Link disalin ✓"; } catch { $("#cp").textContent = "Salin dari address bar"; } setTimeout(() => $("#cp").textContent = "Salin link", 2500); });
 
